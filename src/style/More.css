@@ -1,0 +1,13 @@
+.privacy-main {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    background: #ffffff;
+    margin: 10px 10px; 
+}
+.privacy-main ul li{
+    font-size: 14px;
+    color: #555;
+}
+.privacy-main p{
+    color: #555;
+    color: 14px;
+}

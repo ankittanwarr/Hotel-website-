@@ -1,0 +1,104 @@
+.footer-logo img {
+    width: 50px;
+    background: white;
+}
+
+.footer-btn input {
+    width: 150px;
+}
+
+.footer-link {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-link p a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.9s ease-in-out;
+    padding: 0;
+}
+
+.footer-link p i {
+    color: white;
+}
+
+.footer-link a:hover {
+    margin-left: 8px;
+}
+
+.footer-icon-i i {
+    margin-right: 15px;
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    display: inline-block;
+    line-height: 44px;
+    border: 1px solid white;
+    color: white;
+    text-align: center;
+    border-radius: 50%;
+    transition: background-position 0.5s ease-in-out;
+    background: linear-gradient(to right, #7952b3 50%, transparent 50%);
+    background-size: 200% 100%;
+    background-position: right;
+}
+
+.footer-icon-i i:hover {
+    background-position: left;
+}
+
+.footer-btn button {
+    transition: background-position 0.9s ease-in-out;
+    background: linear-gradient(to right, #7952b3 50%, transparent 50%);
+    background-size: 200% 100%;
+    background-position: right;
+    color: white;
+    border: 2px solid white;
+}
+
+.footer-btn button:hover {
+    background-position: left;
+}
+
+h5 {
+    color: #7952b3;
+    font-weight: 600;
+    padding-block: 10px;
+}
+
+.footer-btn input {
+    margin-right: 10px;
+}
+
+
+.footer {
+    background-color: #0d1526;
+    color: white;
+    padding-block: 50px;
+}
+
+.footer p {
+    font-size: 13px;
+}
+.footer-end{
+    display: flex;
+    cursor: pointer;
+}
+.footer-end .endd{
+    margin-left: 100px;
+}
+.footer-end .endd span:hover{
+    color: #7952b3;
+}
+
+@media screen and (max-width:360px) {
+    .footer-logo{
+        margin-top: 10px;
+        font-size: 16px;
+    }
+    .footer-logo img{
+        width: 30px;
+    }
+}

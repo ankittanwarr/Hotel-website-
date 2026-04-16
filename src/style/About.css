@@ -1,0 +1,72 @@
+.image-section img {
+    border-radius: 30px;
+
+}
+
+.image-section img {
+    transition: 0.5s ease-in;
+margin-top: 20px;
+}
+
+.image-section img:hover {
+    scale: 1.02;
+}
+
+
+
+
+.history {
+    background: #faf7f2;
+    padding-block: 40px;
+}
+
+.text-section p {
+    font-size: 15px;
+    line-height: 1.4rem;
+    color: #555;
+}
+
+.text-section h4 {
+    color: #7952b3;
+    font-weight: 600;
+}
+
+.text-section p span {
+    font-weight: 600;
+}
+
+.text-section-2 p {
+    font-size: 15px;
+    color: #555;
+    font-weight: 500;
+}
+
+.hotel-name {
+    color: #7952b3 !important;
+}
+
+.image-section-2 img {
+    border-radius: 30px;
+    margin-block: 60px;
+    transition: 0.5s ease-in;
+}
+
+.image-section-2 img:hover {
+    scale: 1.02;
+}
+
+.about-stats {
+    background: linear-gradient(135deg, #ffedd5, #fff7ed);
+    color: #7a3e1d;
+    padding: 80px 0;
+    align-items: center;
+    text-align: center;
+    margin-block: 30px;
+}
+.about-stats h3{
+    font-weight: 700;
+    font-size: 30px;
+}
+.about-stats p {
+    font-size: 15px;
+}
